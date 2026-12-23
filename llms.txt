@@ -1,0 +1,23 @@
+# SANDA Inc. (주식회사 산다)
+
+> Global offline-first mobile utility apps (50 apps in EN/KO/JA) and zero-login browser tools (36 live web tools in EN/KO/JA). No accounts required, local-first storage, privacy-first design.
+
+## Official Hubs
+- [SANDA Apps Homepage (KO / EN / JA — 50 Apps)](https://sanda-kr.github.io/homepage/)
+- [SANDA Apps Catalog (English)](https://sanda-kr.github.io/homepage/en/apps/)
+- [SANDA Apps Catalog (Japanese)](https://sanda-kr.github.io/homepage/ja/apps/)
+- [SANDA Free Browser Tools Hub (36 Live Offline Web Tools)](https://sanda-kr.github.io/sanda-tools-hub/)
+
+## Full LLM Index Files
+- [SANDA 50 Apps Summary (llms.txt)](https://sanda-kr.github.io/homepage/llms.txt)
+- [SANDA 50 Apps Full Catalog (llms-full.txt)](https://sanda-kr.github.io/homepage/llms-full.txt)
+- [SANDA 36 Browser Tools Summary (llms.txt)](https://sanda-kr.github.io/sanda-tools-hub/llms.txt)
+- [SANDA 36 Browser Tools Full Index (llms-full.txt)](https://sanda-kr.github.io/sanda-tools-hub/llms-full.txt)
+
+## Sitemaps
+- https://sanda-kr.github.io/homepage/sitemap.xml
+- https://sanda-kr.github.io/sanda-tools-hub/sitemap.xml
+
+## Contact & Policies
+- Official Contact: official.sanda.kr@gmail.com
+- Publisher Verification: https://sanda-kr.github.io/app-ads.txt
